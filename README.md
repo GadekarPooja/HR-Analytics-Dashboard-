@@ -1,4 +1,4 @@
-# HR-Analytics-Dashboard-
+# HR-Analytics Dashboard
 
 This dashboard analyzes employee attrition trends, workforce performance, and HR metrics across different departments, age groups, salary slabs, and job roles to generate meaningful
 business insights.
@@ -9,6 +9,7 @@ The objective of this project is to analyze employee data and understand workfor
 decision-making through data-driven insights.
 
 🛠 Tools & Technologies Used
+
 • Power BI
 
 • Excel / CSV Dataset
@@ -22,6 +23,7 @@ decision-making through data-driven insights.
 • Interactive Dashboard Design
 
  Project:
+ 
   • Data Cleaning & Transformation for accurate HR analysis
  
  • Built interactive dashboards and KPI reports using Power BI
@@ -33,6 +35,7 @@ decision-making through data-driven insights.
  • Created dynamic visualizations for better decision-making
 
 🔹 Key Insights:
+
 • Total Employees Analysis
  
  • Attrition & Attrition Rate Tracking
@@ -48,6 +51,7 @@ decision-making through data-driven insights.
  • Employee Experience & Workforce Trends
 
 🔹 Dashboard Features:
+
  • Interactive filters and slicers
  
  • Dynamic KPI Cards & Charts
